@@ -87,5 +87,6 @@ while game_status.lower().strip() == "да":
     best_name, best_score = load_best_score("records.json")
 
     print(f"Лучший результат: {best_name} - {best_score}")
+    print("Ты молодец!!!")
 
     game_status = input("Сыграть еще? (Да/Нет) ")
